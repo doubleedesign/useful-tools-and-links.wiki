@@ -11,6 +11,7 @@
 * [Owl Carousel 2](https://owlcarousel2.github.io/OwlCarousel2/index.html) - touchable, configurable carousel
 * [Swipebox](http://brutaldesign.github.io/swipebox/) - touchable lightbox
 * [inView](https://github.com/protonet/jquery.inview) - adds a bindable 'inview' event for detecting when an element is scrolled into view
+* [Selectric](http://selectric.js.org/) - enables proper styling of selectbox options
 * [Selectize](https://selectize.github.io/selectize.js/) - jQuery-based hybrid of a textbox and a selectbox.
 
 ## General Links
