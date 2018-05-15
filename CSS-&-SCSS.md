@@ -13,4 +13,5 @@
 * [Flexbox Cheatsheet](https://yoksel.github.io/flex-cheatsheet/#display)
 
 ## General Links
+* [Awesome SASS](https://github.com/Famolus/awesome-sass) Curated list of awesome Sass and SCSS frameworks, libraries, style guides, articles, and resources
 * [Advanced SCSS](https://gist.github.com/jareware/4738651) or 16 cool things you may not have known your stylesheets could do
