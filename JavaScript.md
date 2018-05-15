@@ -4,11 +4,11 @@
 
 ## Vanilla Plugins
 
-* [Tippy](https://atomiks.github.io/tippyjs/)- Vanilla JS tooltip library
+* [Tippy](https://atomiks.github.io/tippyjs/) - Vanilla JS tooltip library
 
 ## jQuery Plugins
 
-* [Owl Carousel 2](https://owlcarousel2.github.io/OwlCarousel2/index.html)
+* [Owl Carousel 2](https://owlcarousel2.github.io/OwlCarousel2/index.html) - touchable, configurable carousel
 * [Swipebox](http://brutaldesign.github.io/swipebox/) - touchable lightbox
 * [inView](https://github.com/protonet/jquery.inview) - A jQuery plugin that adds a bindable 'inview' event for detecting when an element is scrolled into view
 * [Selectize](https://selectize.github.io/selectize.js/) - jQuery-based hybrid of a textbox and a selectbox.
