@@ -1,0 +1,1 @@
+* [Password protecting PDF files in WordPress](https://designmecreative.com/password-protecting-pdf-files-in-wordpress/)
