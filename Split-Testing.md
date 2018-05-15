@@ -1,0 +1,1 @@
+* [How to do A/B Split Testing with Google Analytics](http://www.wpbeginner.com/wp-tutorials/how-to-ab-split-testing-in-wordpress-using-google-analytics/) - tutorial on using Analytics to set up split testing without a WordPress plugin
