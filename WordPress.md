@@ -1,1 +1,2 @@
+* [Change WordPress upload MIME types](https://paulund.co.uk/change-wordpress-upload-mime-types)
 * [Password protecting PDF files in WordPress](https://designmecreative.com/password-protecting-pdf-files-in-wordpress/)
