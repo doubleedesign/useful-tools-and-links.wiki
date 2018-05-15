@@ -12,5 +12,5 @@
 * [Flexbox Froggy](https://flexboxfroggy.com/) - a game to help learn flexbox layout
 * [Flexbox Cheatsheet](https://yoksel.github.io/flex-cheatsheet/#display)
 
-# General Links
+## General Links
 * [Advanced SCSS](https://gist.github.com/jareware/4738651) or 16 cool things you may not have known your stylesheets could do
