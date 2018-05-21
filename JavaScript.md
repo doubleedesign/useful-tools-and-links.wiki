@@ -16,3 +16,4 @@
 
 ## General Links
 * [PlainJS](https://plainjs.com/) - The Vanilla JavaScript Repository
+* [Vanilla JS equivalents of jQuery methods ](https://gist.github.com/joyrexus/7307312)
