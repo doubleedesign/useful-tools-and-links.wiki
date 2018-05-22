@@ -1,1 +1,3 @@
 * [How to do A/B Split Testing with Google Analytics](http://www.wpbeginner.com/wp-tutorials/how-to-ab-split-testing-in-wordpress-using-google-analytics/) - tutorial on using Analytics to set up split testing without a WordPress plugin
+
+* [How to track events on your website with Google Tag Manager](https://medium.com/analytics-for-humans/how-to-track-events-on-your-website-with-google-tag-manager-c9c4a510c77c) - track which things are clicked and other useful things
