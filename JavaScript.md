@@ -5,6 +5,7 @@
 ## Vanilla Plugins
 
 * [Tippy](https://atomiks.github.io/tippyjs/) - Vanilla JS tooltip library
+* [Sticky Sidebar](https://abouolia.github.io/sticky-sidebar/) - Stick stuff on scroll
 
 ## jQuery Plugins
 
