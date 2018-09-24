@@ -9,8 +9,9 @@
 * [CSS3 Transform Generator](http://www.css3-generator.de/transform.html)
 
 ## Flexbox
-* [Flexbox Froggy](https://flexboxfroggy.com/) - a game to help learn flexbox layout
+* [Flexbugs](https://github.com/philipwalton/flexbugs) - A community-curated list of flexbox issues and cross-browser workarounds for them
 * [Flexbox Cheatsheet](https://yoksel.github.io/flex-cheatsheet/#display)
+* [Flexbox Froggy](https://flexboxfroggy.com/) - a game to help learn flexbox layout
 
 ## General Links
 * [Awesome SASS] - (https://github.com/Famolus/awesome-sass) Curated list of awesome Sass and SCSS frameworks, libraries, style guides, articles, and resources
