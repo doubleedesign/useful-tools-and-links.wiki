@@ -6,6 +6,7 @@
 
 * [Tippy](https://atomiks.github.io/tippyjs/) - Vanilla JS tooltip library
 * [Sticky Sidebar](https://abouolia.github.io/sticky-sidebar/) - Stick stuff on scroll
+* [ScrollPosStyler](https://github.com/acch/scrollpos-styler) - Adjust styling based on scroll position
 
 ## jQuery Plugins
 
