@@ -11,6 +11,7 @@
 ## jQuery Plugins
 
 * [Owl Carousel 2](https://owlcarousel2.github.io/OwlCarousel2/index.html) - touchable, configurable carousel
+* [FancyBox 3](https://fancyapps.com/fancybox/3/) - touchable lightbox (you have to pay for it for commercial use, but I think it's worth it)
 * [Swipebox](http://brutaldesign.github.io/swipebox/) - touchable lightbox
 * [inView](https://github.com/protonet/jquery.inview) - adds a bindable 'inview' event for detecting when an element is scrolled into view
 * [Selectric](http://selectric.js.org/) - enables proper styling of selectbox options
